@@ -1,0 +1,10 @@
+{
+  "framework_implementation": 2,
+  "data_privacy": 1.5,
+  "cloud_governance": 1,
+  "regulatory_compliance": 1,
+  "employee_awareness": 1,
+  "vendor_risk": 1,
+  "identity_access": 2,
+  "operational_resilience": 1.5
+}

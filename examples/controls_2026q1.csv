@@ -1,0 +1,31 @@
+domain,control_id,control,rating,evidence,nist_csf_function
+framework_implementation,FI-01,Information security policy approved by management and reviewed annually,3,yes,Govern
+framework_implementation,FI-02,Cybersecurity framework adopted with named control owners,2,no,Govern
+framework_implementation,FI-03,Annual risk assessment of systems that hold financial data,3,yes,Identify
+framework_implementation,FI-04,Inventory of cloud and on-premises assets holding financial data,2,no,Identify
+data_privacy,DP-01,Financial data encrypted at rest in the cloud accounting platform,4,yes,Protect
+data_privacy,DP-02,Encryption in transit for all accounting integrations and APIs,4,yes,Protect
+data_privacy,DP-03,Financial and personal data classified with retention rules,2,no,Identify
+data_privacy,DP-04,Data loss prevention on bulk exports of ledgers and customer records,2,no,Protect
+cloud_governance,CG-01,Cloud provider security attestations (e.g. SOC reports) reviewed yearly,3,no,Govern
+cloud_governance,CG-02,Cloud configuration monitored against an approved baseline,2,no,Detect
+cloud_governance,CG-03,Shared-responsibility split documented for each cloud service,3,yes,Govern
+cloud_governance,CG-04,Accounting data backed up to storage outside the primary provider,3,yes,Recover
+regulatory_compliance,RC-01,Applicable financial and privacy regulations mapped to controls,3,yes,Govern
+regulatory_compliance,RC-02,Internal controls over financial reporting tested and results tracked,4,yes,Identify
+regulatory_compliance,RC-03,Breach notification procedure aligned with legal deadlines,2,no,Respond
+regulatory_compliance,RC-04,Compliance evidence retained and retrievable for auditors,3,yes,Govern
+employee_awareness,EA-01,Security awareness training completed by all finance staff each year,2,no,Protect
+employee_awareness,EA-02,Quarterly phishing simulations for finance and accounts payable staff,1,no,Protect
+employee_awareness,EA-03,Payment-fraud and invoice-redirection procedures known to AP staff,2,no,Protect
+vendor_risk,VR-01,Security assessment before onboarding vendors with access to financial data,1,no,Govern
+vendor_risk,VR-02,Vendor contracts include security and breach-notification clauses,3,yes,Govern
+vendor_risk,VR-03,Vendor accounts reviewed and revoked at contract end,2,no,Protect
+vendor_risk,VR-04,Critical vendors reassessed at least annually,1,no,Govern
+identity_access,IA-01,Multi-factor authentication for every accounting system user,4,yes,Protect
+identity_access,IA-02,Quarterly user access reviews for financial applications,2,no,Protect
+identity_access,IA-03,Segregation of duties enforced in vendor and payment workflows,3,no,Protect
+identity_access,IA-04,Access logs of financial systems reviewed at least monthly,1,no,Detect
+operational_resilience,OR-01,Incident response plan for financial systems tested every year,3,yes,Respond
+operational_resilience,OR-02,Recovery time objectives defined and restores tested,3,yes,Recover
+operational_resilience,OR-03,Security event monitoring with alerts on financial systems,2,no,Detect
